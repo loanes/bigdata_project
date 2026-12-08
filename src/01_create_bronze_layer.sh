@@ -4,9 +4,9 @@ set -euo pipefail
 BUCKET="${BUCKET:-$KUBERNETES_NAMESPACE}"
 PREFIX="s3://$BUCKET/tennis/bronze"
 
-aws s3 --profile default cp data/raw/ "$PREFIX/" --recursive --exclude "*" --include "*.csv"
+aws s3 cp data/raw/ "$PREFIX/" --recursive --exclude "*" --include "*.csv"
 
 echo "Contents of $PREFIX:"
-aws s3 --profile default ls "$PREFIX/" --human-readable --summarize
+aws s3 ls "$PREFIX/" --human-readable --summarize
 date
 echo "Namespace: $KUBERNETES_NAMESPACE"
