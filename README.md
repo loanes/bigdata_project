@@ -27,6 +27,6 @@ At equal ranking, does a left-hander win more often than a right-hander, and doe
 ## Reproduction
 ```bash
 export BUCKET="$KUBERNETES_NAMESPACE"
-bash src/00_download_raw.sh     # downloads the 7 raw CSV files into data/raw/
-bash src/01_upload_bronze.sh    # uploads them to the S3 bronze layer
+bash src/00_download_raw_data.sh     # downloads the 7 raw CSV files into data/raw/
+bash src/01_create_bronze_layer.sh    # uploads them to the S3 bronze layer
 ```
